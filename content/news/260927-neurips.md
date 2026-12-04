@@ -13,7 +13,7 @@ We will be at NeurIPS 2026 in Atlanta! Come to our talks and say hi at our poste
 * **Xiao Liu**, Junsol Kim, Shiyang Lai, Jacy Reese Anthis, Siyang Wu, **Chenhao Tan**, and James Evans. [Introspection Tools Help LLMs Understand and Control Themselves](https://openreview.net/forum?id=GgN3oK68Eu). NeurIPS 2026 Position Paper Track.
 * Zekai Tong, Ruiyao Xu, Aryan Shrivastava, **Chenhao Tan**, and Ari Holtzman. [The Text Uncanny Valley: Non-Monotonic Performance Degradation in LLM Information Retrieval](https://openreview.net/forum?id=2dLQDrT09Z). NeurIPS 2026 Evaluations and Datasets Track.
 * Sanjana Ramprasad, Pranav Mani, **Chenhao Tan**, Byron C Wallace, and Elisa Ferracane. [Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity](https://openreview.net/forum?id=0wbnAGgl8S). NeurIPS 2026 Evaluations and Datasets Track.
-* **Miaosen Chai**, Wang Bill Zhu, Shangshang Wang, Yejia Liu, Song Bian, Honghua Dong, Willie Neiswanger, and Robin Jia. [Precise Debugging Benchmark: Is Your LLM Debugging or Regenerating Code?](https://openreview.net/forum?id=qBuOrD12Mv). NeurIPS 2026 Evaluations and Datasets Track.
+* **Miaosen Chai**, Wang Bill Zhu, Shangshang Wang, Yejia Liu, Song Bian, Honghua Dong, Willie Neiswanger, and Robin Jia. [Precise Debugging Benchmark: Is Your LLM Debugging or Regenerating Code?](https://precise-debugging-benchmark.github.io/). NeurIPS 2026 Evaluations and Datasets Track.
 
 ## Workshop Papers
 
