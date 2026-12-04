@@ -1,0 +1,20 @@
+{{ $people := .Site.Data.people.people }}
+{{ $all := slice }}
+{{ range $group, $members := $people }}
+    {{ $all = $all | append $members }}
+{{ end }}
+
+<div class="people__group">
+    {{ range $entry := split (.Get "ids") "," }}
+        {{ $parts := split (trim $entry " ") "|" }}
+        {{ $id := index $parts 0 }}
+        {{ $person := index (where $all "id" $id) 0 }}
+        {{ if not $person }}
+            {{ $person = dict "id" $id "name" (index $parts 1) }}
+            {{ if gt (len $parts) 2 }}
+                {{ $person = merge $person (dict "homepage" (index $parts 2)) }}
+            {{ end }}
+        {{ end }}
+        {{ partial "person.html" $person }}
+    {{ end }}
+</div>

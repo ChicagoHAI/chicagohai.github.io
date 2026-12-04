@@ -1,0 +1,12 @@
+<div class="paper">
+    {{- with .Get "when" }}<div class="paper__when">{{ . }}</div>{{ end }}
+    <div class="paper__title">{{ .Get "title" }}</div>
+    {{- with .Inner }}<div class="paper__authors">{{ . | markdownify }}</div>{{ end }}
+    <div class="paper__tags">
+        {{- with .Get "highlight" }}<span class="paper__tag paper__tag--highlight">{{ . }}</span>{{ end -}}
+        {{- with .Get "venue" }}<span class="paper__tag">{{ . }}</span>{{ end -}}
+        {{- range $key := slice "paper" "code" "website" "slides" "poster" "video" "blog" }}
+            {{- with $.Get $key }}<a class="paper__button" href="{{ . }}">{{ humanize $key }}</a>{{ end -}}
+        {{- end }}
+    </div>
+</div>
