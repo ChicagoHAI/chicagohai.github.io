@@ -29,6 +29,10 @@ We will be at NeurIPS 2026 in Atlanta and Sydney! Come to our talks and say hi a
 **Nathan Delisle**, **Chenhao Tan**
 {{< /paper >}}
 
+{{< paper type="Poster" day="Fri, Dec 11" time="4:30 PM" title="Agent-Native Research Artifacts" room="Hall C1 #A1224" paper="https://arxiv.org/abs/2611.13548" >}}
+Jiachen Liu , Jiaxin Pei, Jintao Huang, Chenglei Si, Ao Qu, Robert Tang, Runyu Lu, Lichang Chen, **Xiaoyan Bai**, Haizhong Zheng, Shirui Chen, Zhiyang Chen, Haojie Ye, Yujuan Fu, Zexue He, Zijian Jin, Zhenyu Zhang, Shangquan Sun, Maestro Harmon, Dianzhuo Wang, Qian-Ze Zhu, Jiachen Sun, Mingyuan Wu, Baoyu Zhou, Chenyu You, Shijian Lu, Yiming Qiu, Fan Lai, Yuan Yuan, Yao Li, Junyuan Hong, Ruihao Zhu, Beidi Chen, Alex Pentland, Ang Chen, Mosharaf Chowdhury, Zechen Zhang
+{{< /paper >}}
+
 {{< paper type="Co-organizer" day="Sat, Dec 12" time="All day" title="Interpretability for Discovery" room="Room C108–C109" website="https://interpretability4discovery.github.io/" >}}
 **Xiaoyan Bai**, Yonatan Belinkov, Ekdeep Singh Lubana, Yaniv Nikankin, **Chenhao Tan**, Amirtha Varshini A S
 {{< /paper >}}
