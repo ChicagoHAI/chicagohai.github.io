@@ -3,6 +3,7 @@
 {{ range $group, $members := $people }}
     {{ $all = $all | append $members }}
 {{ end }}
+{{ $jobMarket := split (.Get "jobmarket" | default "") "," }}
 
 <div class="people__group">
     {{ range $entry := split (.Get "ids") "," }}
@@ -15,6 +16,16 @@
                 {{ $person = merge $person (dict "homepage" (index $parts 2)) }}
             {{ end }}
         {{ end }}
-        {{ partial "person.html" $person }}
+        <figure class="people__person">
+            {{ with resources.GetMatch (print "images/people/" $id ".*") }}
+            <img class="people__image" src="{{ .RelPermalink }}" alt="{{ $person.name }}">
+            {{ else }}
+            <img class="people__image" src="/avatar.jpg" alt="{{ $person.name }}">
+            {{ end }}
+            <figcaption class="people__caption">
+                {{ with $person.homepage }}<a href="{{ . }}">{{ $person.name }}</a>{{ else }}{{ $person.name }}{{ end }}
+                {{ if in $jobMarket $id }}<br><span class="people__tag">On the job market</span>{{ end }}
+            </figcaption>
+        </figure>
     {{ end }}
 </div>

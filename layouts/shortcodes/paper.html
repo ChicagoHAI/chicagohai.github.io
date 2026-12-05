@@ -1,12 +1,27 @@
+{{- $labels := dict "code" "Code" "website" "Website" "slides" "Slides" "poster" "Poster" "video" "Video" "blog" "Blog" "x" "X Thread" -}}
+{{- $link := .Get "paper" -}}
+{{- $extras := slice "code" "website" "slides" "poster" "video" "blog" "x" -}}
+{{- if not $link }}{{ $link = .Get "website" }}{{ $extras = slice "code" "slides" "poster" "video" "blog" "x" }}{{ end -}}
+{{- $buttons := slice -}}
+{{- range $key := $extras }}{{ with $.Get $key }}{{ $buttons = $buttons | append (dict "href" . "label" (index $labels $key)) }}{{ end }}{{ end -}}
 <div class="paper">
-    {{- with .Get "when" }}<div class="paper__when">{{ . }}</div>{{ end }}
-    <div class="paper__title">{{ .Get "title" }}</div>
-    {{- with .Inner }}<div class="paper__authors">{{ . | markdownify }}</div>{{ end }}
-    <div class="paper__tags">
-        {{- with .Get "highlight" }}<span class="paper__tag paper__tag--highlight">{{ . }}</span>{{ end -}}
-        {{- with .Get "venue" }}<span class="paper__tag">{{ . }}</span>{{ end -}}
-        {{- range $key := slice "paper" "code" "website" "slides" "poster" "video" "blog" }}
-            {{- with $.Get $key }}<a class="paper__button" href="{{ . }}">{{ humanize $key }}</a>{{ end -}}
+    <div class="paper__type">
+        <span>{{ .Get "type" }}</span>
+        {{- with .Get "highlight" }}<b class="paper__highlight">{{ . }}</b>{{ end -}}
+    </div>
+    <div class="paper__when">
+        {{- with .Get "day" }}<b>{{ . }}</b>{{ end -}}
+        {{- with .Get "time" }}<span>{{ . }}</span>{{ end -}}
+        {{- with .Get "room" }}<small>{{ . }}</small>{{ end -}}
+    </div>
+    <div class="paper__main">
+        <div class="paper__title">{{ with $link }}<a href="{{ . }}">{{ $.Get "title" }}</a>{{ else }}{{ .Get "title" }}{{ end }}</div>
+        {{- with .Inner }}<div class="paper__authors">{{ . | markdownify }}</div>{{ end }}
+        {{- with .Get "venue" }}<div class="paper__venue">{{ . }}</div>{{ end }}
+        {{- with $buttons }}
+        <div class="paper__buttons">
+            {{- range . }}<a class="paper__button" href="{{ .href }}">{{ .label }}</a>{{ end -}}
+        </div>
         {{- end }}
     </div>
 </div>
