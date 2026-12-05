@@ -9,6 +9,10 @@ We will be at NeurIPS 2026 in Atlanta and Sydney! Come to our talks and say hi a
 
 {{< listSomePeople ids="xiaoyan_bai,miaosen_chai,qirun_dai,mingxuan_li,xiao_liu,dang_nguyen,chenhao_tan,jiayi_zhang" jobmarket="" >}}
 
+{{< paper type="Poster" day="Wed, Dec 9" time="10:00 AM" title="SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories" room="Hall C1, #A300" venue="Evaluations and Datasets Track" paper="https://arxiv.org/abs/2611.05512v1" website="https://bespokelabs.ai/blog/slackbench" >}}
+**Mingxuan (Aldous) Li**, Huanzhi Mao, Ruitao Zheng, Jarod Stanbury James, Yunze Li, Natanya Anderson, Joseph Gonzalez, Alex Dimakis
+{{< /paper >}}
+
 {{< paper type="Poster" day="Wed, Dec 9" time="4:30 PM" title="Precise Debugging Benchmark: Is Your LLM Debugging or Regenerating Code?" room="Hall C1, #A1111" venue="Evaluations and Datasets Track" paper="https://arxiv.org/abs/2604.17338" website="https://precise-debugging-benchmark.github.io/" >}}
 **Miaosen Chai**, Wang Bill Zhu, Shangshang Wang, Yejia Liu, Song Bian, Honghua Dong, Willie Neiswanger, Robin Jia
 {{< /paper >}}
