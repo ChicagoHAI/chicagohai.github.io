@@ -57,6 +57,10 @@ Junlin Yang, Dylan Zhang, Xiangchen Song, **Qirun Dai**, **Xiao Liu**, Yuen Chen
 **Cristina Garbacea**, **Chenhao Tan**
 {{< /paper >}}
 
+{{< paper type="Poster" day="Tue, Dec 8" time="5:00 PM" title="Persona-Model Collapse in Emergent Misalignment" room="Hall 1–4, #S618" venue="Main Conference" paper="https://arxiv.org/abs/2605.12850" >}}
+**Davi Bastos Costa**, Renato Vicente
+{{< /paper >}}
+
 {{< paper type="Poster" day="Tue, Dec 8" time="5:00 PM" title="The Text Uncanny Valley: Non-Monotonic Performance Degradation in LLM Information Retrieval" room="Hall 1–4, #S4511" venue="Evaluations and Datasets Track" paper="https://arxiv.org/abs/2605.07186" >}}
 Zekai Tong, Ruiyao Xu, Aryan Shrivastava, **Chenhao Tan**, Ari Holtzman
 {{< /paper >}}
