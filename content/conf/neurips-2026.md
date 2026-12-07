@@ -41,7 +41,7 @@ Jiachen Liu , Jiaxin Pei, Jintao Huang, Chenglei Si, Ao Qu, Robert Tang, Runyu L
 **Haokun Liu**, **Filbert Aurelian Tjiaranata**, **Chenhao Tan**
 {{< /paper >}}
 
-{{< paper type="Workshop" day="Sat, Dec 12" title="Benchmarking Agentic Review Systems" room="Room C202–C204" venue="AI-Native Academia Workshop" highlight="Oral" paper="https://arxiv.org/abs/2606.19749" >}}
+{{< paper type="Workshop" day="Sat, Dec 12" title="Benchmarking Agentic Review Systems" room="Room C202–C204" venue="AI-Native Academia Workshop" highlight="Oral" award="🏆 Best Paper Honorable Mention" paper="https://arxiv.org/abs/2606.19749" >}}
 **Dang Nguyen**, Wanqing Hao, Yanai Elazar, **Chenhao Tan**
 {{< /paper >}}
 
