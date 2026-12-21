@@ -32,7 +32,7 @@ Blog on [CivicChats - Building AI to support voting behavior](https://cichicago.
 Check this [page](https://chenhaot.com) for updated research directions!
 We are always looking for motivated postdocs, PhD students, and undergraduates! Please read this [page](https://fossick.ai/) if you are interested. 
 
-Follow us on [Bluesky](https://bsky.app/profile/chicagohai.bsky.social), [X](https://x.com/ChicagoHAI), and [substack](https://substack.com/@cichicago).
+Follow us on [Bluesky](https://bsky.app/profile/chicagohai.bsky.social), [X](https://x.com/ChicagoHAI), and [Substack](https://chicagohumanailab.substack.com/).
 
 
 
