@@ -40,7 +40,7 @@ Follow us on [Bluesky](https://bsky.app/profile/chicagohai.bsky.social), [X](htt
 
 {{< summaryNews >}}
 
-## Demo Links
+## Research Artifacts
 
 {{< include page="demos" >}}
 

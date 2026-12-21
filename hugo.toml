@@ -26,7 +26,7 @@ footer = { text = "A warm cup of CHAI" }
   weight = 1
 
 [[menu.main]]
-  name = "Demos"
+  name = "Research Artifacts"
   url = "/demos"
   weight = 2
 
