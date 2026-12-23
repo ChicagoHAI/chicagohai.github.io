@@ -54,18 +54,19 @@ Follow us on [Bluesky](https://bsky.app/profile/chicagohai.bsky.social), [X](htt
 
 ### PhDs & Postdocs
 
+* [Taewook Kim](https://taewookkim.com) (Postdoc 2026 -> PocketFM)
 * [Cristina Garbacea](https://cristinagarbacea.com/) (Postdoc 2026 -> Tenure-Track Faculty at CISPA Helmholtz Center for Information Security)
-* [Karen Zhou](https://karen-zhou.com/) (PhD 2026)
-* [Mourad Heddaya](https://mheddaya.com/) (PhD 2026)
-* [Haokun Liu](https://haokunliu.com/) (PhD 2026)
+* [Karen Zhou](https://karen-zhou.com/) (PhD 2026 -> Google Research)
+* [Mourad Heddaya](https://mheddaya.com/) (PhD 2026 -> Harvey)
+* [Haokun Liu](https://haokunliu.com/) (PhD 2026 -> SAI Labs)
 * [Julia Mendelsohn](https://juliamendelsohn.github.io/) (Postdoc 2025 -> Assistant Professor at University of Maryland)
 * [Chacha Chen](https://chacha-chen.github.io/) (PhD 2025 -> Apple)
 * [Yangqiaoyu (Rosa) Zhou](https://rosafish.github.io/) (PhD 2025 -> Microsoft)
 * [Chao-Chun Hsu](https://chaochunhsu.github.io/) (PhD 2024 -> Amazon)
-* [Han Liu](https://hanliuai.github.io/) (PhD 2024)
+* [Han Liu](https://hanliuai.github.io/) (PhD 2024 -> EvenUp)
 * [Shi Feng](https://ihsgnef.github.io/) (Postdoc 2023 -> Research Associate at NYU -> Assistant Professor at George Washington University)
 * [Samuel Carton](https://shcarton.github.io/) (Postdoc 2022 -> Assistant Professor at the University of New Hampshire)
-* [Vivian Lai](https://vivlai.github.io/) (PhD 2022 -> Research scientist at VISA research) 
+* [Vivian Lai](https://vivlai.github.io/) (PhD 2022 -> Research scientist at VISA research -> Abridge) 
 * [Estelle Smith](https://estellesmithphd.com) (Postdoc 2022 -> Assistant Professor at the Colorado School of Mines)
 * [Jason Shuo Zhang](http://www.jasondarkblue.com/) (PhD 2020 -> Postdoc at Max Planck Institute -> Machine Learning Scientist at ASOS)
 
@@ -89,7 +90,7 @@ Follow us on [Bluesky](https://bsky.app/profile/chicagohai.bsky.social), [X](htt
 * Aditya Krishna (Undergraduate 2024)
 * Zander Meitus (Master 2023)
 * [Harry Tian](https://harry-tian.github.io/) (Master 2023 -> PhD at Purdue University)
-* [Yiming Zhang](https://y0mingzhang.github.io) (Master 2023 -> PhD at CMU)
+* [Yiming Zhang](https://y0mingzhang.github.io) (Master 2023 -> PhD at CMU -> Anthropic)
 * [Kenan Tang](https://kenantang.github.io/page/) (Undergrad 2023 -> PhD at UCSB)
 * Brent DeVries (Undergraduate 2022)
 * David Atkinson (Undergrad 2019, University of Colorado Boulder)
