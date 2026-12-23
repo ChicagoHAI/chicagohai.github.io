@@ -1,5 +1,5 @@
 title = "Chicago Human+AI Lab"
-baseURL = "https://chicagohai.github.io"
+baseURL = "https://chicagohai.uchicago.edu"
 theme = "researcher"
 enableEmoji = true
 math = false          # enable KaTeX (https://katex.org/) globally
