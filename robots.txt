@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chicagohai.uchicago.edu/sitemap.xml
+Sitemap: https://chicagohai.uchicago.edu/election-nlp/sitemap.xml
