@@ -25,7 +25,7 @@ Zhengzhe Fu, Fei Wu, and Yueting Zhuang. [Unfolding and Modeling the Recovery Pr
 ## 2022
 
 * [Han Liu][han_liu], [Yizhou Tian](https://harry-tian.github.io), [Chacha Chen][chacha_chen], [Shi Feng][shi_feng], [Yuxin Chen][yuxin_chen], _Chenhao Tan_. [Towards Effective Case-Based Decision Support with Human-Compatible Representations](https://drive.google.com/file/d/1Jo_UxAb69B-v5oqET8-qjzQIvDsXt-fF/view?usp=sharing). In Proceedings of the 1st ICML 2022 Workshop on Human-Machine Collaboration and Teaming.
-* [Yiming Zhang][yiming_zhang], [Shi Feng][shi_feng], and _Chenhao Tan_. [Active Example Selection for In-Context Learning](https://arxiv.org/abs/2211.04486). EMNLP 2022. [[blog post](https://chicagohai.github.io/active-example-selection/)]
+* [Yiming Zhang][yiming_zhang], [Shi Feng][shi_feng], and _Chenhao Tan_. [Active Example Selection for In-Context Learning](https://arxiv.org/abs/2211.04486). EMNLP 2022. [[blog post](https://chicagohai.uchicago.edu/active-example-selection/)]
 * [Vivian Lai][vivian_lai], [Samuel Carton][sam_carton], Rajat Bhatnagar, [Q. Vera Liao][vera_liao], Yunfeng Zhang, and _Chenhao Tan_. [Human-AI Collaboration via Conditional Delegation: A Case Study of Content Moderation](https://arxiv.org/abs/2204.11788). CHI 2022.
 * [Samuel Carton][sam_carton], [Surya Kanoria][surya_kanoria], and _Chenhao Tan_. [What to Learn, and How: Toward Effective Learning from Rationales](https://arxiv.org/abs/2112.00071). Findings of ACL 2022.
 * _Chenhao Tan_. [On the Diversity and Limits of Human Explanations](https://aclanthology.org/2022.naacl-main.158.pdf). NAACL 2022.

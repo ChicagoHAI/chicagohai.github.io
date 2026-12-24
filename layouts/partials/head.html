@@ -3,7 +3,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <title>{{ .Title }}{{ if not .IsHome }} | {{ .Site.Params.titleAbbr }}{{ end }}</title>
-    <meta name="description" content="{{ .Site.Params.description }}">
+    {{ if ne .Kind "404" }}
+        <link rel="canonical" href="{{ .Permalink }}">
+    {{ end }}
+    {{ $description := .Description }}
+    {{ if and .IsPage (not $description) }}
+        {{ $description = .Summary | plainify | htmlUnescape | truncate 160 }}
+    {{ end }}
+    <meta name="description" content="{{ $description | default .Site.Params.description }}">
     <meta name="author" content='{{ .Site.Params.author }}'>
 
     {{ template "_internal/opengraph.html" . }}
@@ -29,8 +36,9 @@
     {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "url": "https://chicagohai.uchicago.edu",
-        "logo": "https://chicagohai.uchicago.edu/avatar.jpg"
+        "name": {{ .Site.Title }},
+        "url": {{ .Site.Home.Permalink }},
+        "logo": {{ "avatar.jpg" | absURL }}
     }
     </script>
 

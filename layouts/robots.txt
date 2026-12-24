@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}
+Sitemap: {{ "election-nlp/sitemap.xml" | absURL }}

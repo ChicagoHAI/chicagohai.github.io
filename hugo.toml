@@ -2,10 +2,12 @@ title = "Chicago Human+AI Lab"
 baseURL = "https://chicagohai.uchicago.edu"
 theme = "researcher"
 enableEmoji = true
+enableRobotsTXT = true
 math = false          # enable KaTeX (https://katex.org/) globally
 disableKinds = ["taxonomy", "term"]
 
 [params]
+lang = "en"
 titleAbbr = "CHAI"
 author = "CHAI"
 description = "CHAI is a research lab working on developing the best AI for humans at the University of Chicago."

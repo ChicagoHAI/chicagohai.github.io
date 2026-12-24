@@ -10,5 +10,5 @@ description = "Research artifacts from the Chicago Human+AI Lab."
 ### No longer maintained
 
 * [Ari or Chenhao](https://chenhaot.com/ariorchenhao/)
-* [Election NLP](https://chicagohai.github.io/election-nlp/)
+* [Election NLP](https://chicagohai.uchicago.edu/election-nlp/)
 * [Task delegability](https://delegability.github.io/)
